@@ -2,7 +2,7 @@
 platform: &platform cryosat2
 sensor: &sensor siral
 radar_modes:
-    - name: sar
+    - name: ku_sar
       sensor_parameter:
           pulses_per_burst: 64
           range_gates_per_pulse: 128
@@ -21,7 +21,7 @@ radar_modes:
       sar_parameter: &cryosat2_sar_parameters
           hamming_weighting: True
           hamming_ptr_main_lobe_widening_factor: 1.4705
-    - name: sin
+    - name: ku_sin
       sensor_parameter:
           pulses_per_burst: 64
           range_gates_per_pulse: 512

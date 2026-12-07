@@ -1,0 +1,41 @@
+# This is the sensor preset file for the CRISTAL IRIS Ku & Ka-Bands
+platform: cristal
+sensor: iris
+radar_modes:
+    - name: ku_sin
+      sensor_parameter:
+          pulses_per_burst: 64
+          range_gates_per_pulse: 256
+          zero_padding_factor: 2
+          pulse_repetition_frequency: 15119.0
+          burst_repetition_interval: 0.0125
+          frequency: 13_500_000_000.0
+          bandwidth: 500_000_000.0
+          beam_width_along: 0.01710422666954443  # np.deg2rad(0.98)
+          beam_width_across: 0.02129301687433082  # np.deg2rad(1.22)
+          alpha_power_ddm: 0.47356
+          alpha_power_ptr: 0.42349
+          num_look_min: -90
+          num_look_max: 90
+          beamsamp_factor: 2
+      sar_parameter: &cristal_ku_sar_parameters
+          hamming_weighting: True
+          hamming_ptr_main_lobe_widening_factor: 1.4705
+    - name: ka_sar
+      sensor_parameter:
+          pulses_per_burst: 64
+          range_gates_per_pulse: 256
+          zero_padding_factor: 2
+          pulse_repetition_frequency: 15119.0
+          burst_repetition_interval: 0.0125
+          frequency: 35_750_000_000.0
+          bandwidth: 500_000_000.0
+          beam_width_along: 0.006457718232379019  # np.deg2rad(0.37)
+          beam_width_across: 0.00890117918517108  # np.deg2rad(0.51)
+          alpha_power_ddm: 0.47356
+          alpha_power_ptr: 0.42349
+          num_look_min: -90
+          num_look_max: 90
+          beamsamp_factor: 2
+      sar_parameter:
+        <<: *cristal_ku_sar_parameters

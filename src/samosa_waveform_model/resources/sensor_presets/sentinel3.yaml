@@ -1,0 +1,23 @@
+# This is the sensor preset file for the CRISTAL IRIS Ku & Ka-Bands
+platform: sentinel3
+sensor: sral
+radar_modes:
+    - name: ku_sar
+      sensor_parameter:
+          pulses_per_burst: 64
+          range_gates_per_pulse: 128
+          zero_padding_factor: 2
+          pulse_repetition_frequency: 17825.311942959  # 1 / (4488 / 80e6)
+          burst_repetition_interval: 0.012733875  # 1018710 * 1 / 80e6
+          frequency: 13_575_000_000.0
+          bandwidth: 320_000_000.0
+          beam_width_along: 0.02356194490192345  # np.deg2rad(1.35)
+          beam_width_across: 0.02356194490192345  # np.deg2rad(1.35) (Symmetrical dish)
+          alpha_power_ddm: 0.47356
+          alpha_power_ptr: 0.42349
+          num_look_min: -90
+          num_look_max: 90
+          beamsamp_factor: 2
+      sar_parameter:
+          hamming_weighting: True
+          hamming_ptr_main_lobe_widening_factor: 1.4705
