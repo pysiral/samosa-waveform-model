@@ -13,8 +13,7 @@ for a give waveform scenario.
 ## Approximate Roadmap
 
 - Add cython implementation of performance relevant functions
-- Add dedicated support for CS2 LRM & pLRM
-- Add support for other radar altimeters (e.g. Sentinel-3, Sentinel-6)
+- Add support for other radar altimeters (e.g. Sentinel-3, CRISTAL-A)
 
 ## Acknowledgements
 
