@@ -13,6 +13,7 @@ __all__ = [
     "surface_presets",
     "orbit_presets",
     "ORBIT_EXAMPLE",
+    "ORBIT_EXAMPLE_CRISTAL_REF",
     "SENSORS_PRESETS",
     "SurfaceTypeLead",
     "SurfaceTypeSeaIce"
@@ -23,7 +24,7 @@ from typing import Optional
 
 from samosa_waveform_model.samosaplus import ScenarioData
 from samosa_waveform_model.datamodels import PlatformLocation
-from samosa_waveform_model.presets.orbit_presets import ORBIT_EXAMPLE
+from samosa_waveform_model.presets.orbit_presets import ORBIT_EXAMPLE, ORBIT_EXAMPLE_CRISTAL_REF
 from samosa_waveform_model.presets.sensor_presets import SENSORS_PRESETS
 from samosa_waveform_model.presets.surface_presets import SurfaceTypeLead, SurfaceTypeSeaIce
 
