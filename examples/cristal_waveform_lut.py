@@ -18,7 +18,7 @@ from samosa_waveform_model.presets import get_scenario_preset, ORBIT_EXAMPLE_CRI
 
 def main() -> None:
     """
-    Get the output folder and generated waveforms foth both Ku-band and Ka-band.
+    Get the output folder and generated waveforms for both Ku-band and Ka-band.
     The results are written into the specified output folder.
     """
 
